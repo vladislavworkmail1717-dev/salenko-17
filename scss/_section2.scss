@@ -1,0 +1,46 @@
+.statement {
+    width: 100%;
+    min-height: 574px;     
+    background-color: $color-standart-lightGray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 144px 16px; 
+    box-sizing: border-box;
+    opacity: 1;
+
+    .container {
+        width: 100%;
+        max-width: 1280px; 
+        margin: 0 auto;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .statement-content {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+        max-width: 1000px;
+        box-sizing: border-box;
+    }
+
+    .benefit-heading {
+        color: $color-cyan;
+        font-family: $font-main;
+        font-size: 20px;
+        font-weight: 600;
+        margin: 0;
+        text-transform: none;
+    }
+
+    .main-statement {
+        color: $color-silver;     
+        font-family: $font-main;
+        font-size: 51px;
+        font-weight: 600;
+        line-height: 1.2;
+        margin: 0;
+    }
+}

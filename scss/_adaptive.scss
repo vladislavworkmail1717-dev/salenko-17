@@ -1,0 +1,339 @@
+@media (max-width: 992px) {
+
+    // hero1
+    .hero {
+        padding: 120px 16px 80px;
+        min-height: auto;
+
+        .hero-content {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            padding: 32px 24px;
+            gap: 24px;
+        }
+
+        .hero-title {
+            font-size: 40px;
+        }
+
+        .hero-subtitle {
+            font-size: 18px;
+        }
+
+        .hero-btns {
+            width: 100%;
+            max-width: 380px;
+        }
+    }
+    // section2
+    .statement {
+        padding: 100px 24px;
+
+        .main-statement {
+            font-size: 40px;
+        }
+    }
+
+    // section3
+    .methodology {
+        padding: 100px 24px;
+
+        .methodology-header h2 {
+            font-size: 38px;
+        }
+
+    
+        .methodology-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+
+            
+            .methodology-card:last-child {
+                grid-column: 1 / -1;
+                max-width: 50%;
+                margin: 0 auto;
+            }
+        }
+    }
+
+    // section4
+    .continual-assistance {
+        height: auto;
+        min-height: 200px;
+        padding: 40px 32px;
+    }
+
+    // section5
+    .ingenious-services {
+        height: auto;
+        flex-direction: row;
+
+        &__image {
+            width: 50%;
+            min-height: 500px;
+            height: auto;
+
+            img {
+                object-position: center center;
+            }
+        }
+
+        &__content {
+            width: 50%;
+            padding: 48px 32px;
+        }
+
+        &__title {
+            font-size: 38px;
+        }
+
+        &__subtitle {
+            max-width: 100%;
+        }
+
+        &__grid {
+            max-width: 100%;
+            gap: 24px 20px;
+        }
+
+        &__avatar {
+            width: 80px;
+            height: 80px;
+        }
+    }
+
+    // section6
+    .testimonials {
+        height: auto;
+        flex-direction: row;
+
+        &__item {
+            padding: 48px 32px;
+        }
+
+        &__avatar {
+            width: 110px;
+            height: 110px;
+            margin-bottom: 28px;
+        }
+
+        &__text {
+            font-size: 16px;
+        }
+    }
+
+    // footer7
+    .footer {
+        height: auto;
+        padding: 32px 24px;
+
+        &__inner {
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            text-align: center;
+        }
+
+        &__left {
+            align-items: center;
+        }
+
+        &__links {
+            gap: 24px;
+        }
+    }
+}
+
+
+
+@media (max-width: 480px) {
+
+    // hero1
+    .hero {
+        padding: 100px 16px 60px;
+
+        .hero-content {
+            max-width: 100%;
+            min-height: 449px;
+            padding: 32px 16px;
+            gap: 20px;
+        }
+
+        .hero-title {
+            font-size: 32px;
+        }
+
+        .hero-subtitle {
+            font-size: 16px;
+        }
+
+        .hero-btns {
+            flex-direction: column;
+            width: 100%;
+            height: auto;
+            gap: 12px;
+            max-width: 100%;
+
+            .btn-primary,
+            .btn-secondary {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    }
+
+    // section2
+    .statement {
+        padding: 64px 16px;
+        min-height: auto;
+
+        .benefit-heading {
+            font-size: 16px;
+        }
+
+        .main-statement {
+            font-size: 28px;
+            line-height: 1.3;
+        }
+    }
+
+    // section3
+    .methodology {
+        padding: 64px 16px;
+
+        .methodology-header {
+            h2 {
+                font-size: 28px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+        }
+
+        .methodology-grid {
+            grid-template-columns: 1fr;
+            gap: 40px;
+
+            .methodology-card:last-child {
+                grid-column: auto;
+                max-width: 100%;
+                margin: 0;
+            }
+        }
+    }
+
+    // section4
+    .continual-assistance {
+        height: auto;
+        padding: 32px 16px;
+        border-radius: 0;
+
+        .assistance-title {
+            font-size: 16px;
+        }
+
+        .assistance-text {
+            font-size: 13px;
+        }
+    }
+
+    // section5
+    .ingenious-services {
+        flex-direction: column;
+
+        &__image {
+            width: 100%;
+            height: 380px;
+
+            img {
+                object-position: center center;
+            }
+        }
+
+        &__content {
+            width: 100%;
+            padding: 40px 16px;
+        }
+
+        &__title {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+
+        &__subtitle {
+            font-size: 15px;
+            margin-bottom: 32px;
+            max-width: 100%;
+        }
+
+        &__grid {
+            grid-template-columns: 1fr 1fr;
+            gap: 24px 16px;
+            max-width: 100%;
+        }
+
+        &__avatar {
+            width: 72px;
+            height: 72px;
+        }
+
+        &__name {
+            font-size: 13px;
+        }
+
+        &__role {
+            font-size: 12px;
+        }
+    }
+
+    // section6
+    .testimonials {
+        flex-direction: column;
+        height: auto;
+
+        &__item {
+            width: 100%;
+            padding: 48px 24px;
+        }
+
+        &__avatar {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 24px;
+        }
+
+        &__text {
+            font-size: 16px;
+            max-width: 100%;
+        }
+
+        &__author {
+            font-size: 13px;
+        }
+    }
+
+    // footer7
+    .footer {
+        height: auto;
+        padding: 28px 16px;
+
+        &__inner {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            text-align: center;
+        }
+
+        &__left {
+            align-items: center;
+        }
+
+        &__links {
+            flex-direction: column;
+            gap: 12px;
+            align-items: center;
+        }
+    }
+}

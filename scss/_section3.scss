@@ -1,0 +1,84 @@
+.methodology {
+    width: 100%;
+    padding: 160px 16px; 
+    box-sizing: border-box;
+
+    .container {
+        width: 100%;
+        margin: 0 auto;
+        
+        display: flex;
+        flex-direction: column;
+        gap: 40px; 
+    }
+
+    .methodology-header {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        h2 {
+            color: #EEEEEE;
+            font-family: $font-main;
+            font-size: 48px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        p {
+            color: #FFFFFF; 
+            font-family: $font-main;
+            font-size: 20px;
+            margin: 0;
+        }
+    }
+
+    .methodology-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        width: 100%;
+    }
+
+
+    .methodology-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            margin-bottom: 24px;
+            object-fit: cover;
+        }
+
+        .step-label {
+            color: #00ADB5;
+            font-family: $font-main;
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        h3 {
+            color: #EEEEEE;
+            font-family: $font-main;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 0 12px 0;
+        }
+
+        p {
+            color: #FFFFFF;
+            font-family: $font-main;
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 0;
+            max-width: 340px;
+        }
+    }
+}

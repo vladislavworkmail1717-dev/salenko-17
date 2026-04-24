@@ -1,0 +1,168 @@
+.main-header {
+    width: 100%;
+    height: 59px;
+    padding: 0 16px;
+    background-color: $color-fullstie;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 100;
+    overflow: visible;
+
+    .burger-checkbox {
+        display: none;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+
+        img {
+            width: 24px;
+            height: 24px;
+        }
+
+        &-text {
+            color: $color-standart-lightGray;
+            font-weight: 700;
+            font-size: 18px;
+
+            &:hover {
+                color: $color-cyan;
+                border-color: $color-cyan;
+            }
+        }
+    }
+
+    .main-nav {
+        display: flex;
+        flex-grow: 1;
+        justify-content: center;
+
+        .nav-list {
+            display: flex;
+            align-items: center;
+            height: 38px;
+            gap: 16px;
+            padding: 0 16px;
+            margin: 0;
+            list-style: none;
+
+            .nav-item a {
+                text-decoration: none;
+                color: $color-standart-lightGray;
+                font-family: $font-main;
+                font-weight: 500;
+                white-space: nowrap;
+                transition: color 0.3s;
+
+                &:hover {
+                    color: $color-cyan;
+                }
+            }
+        }
+    }
+
+
+    .header-btn {
+        padding: 8px 16px;
+        background: transparent;
+        border: 1px solid $color-light;
+        color: $color-light;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: all 0.3s;
+
+        &:hover {
+            background-color: $color-cyan;
+            border-color: $color-cyan;
+            color: $color-fullstie;
+        }
+
+
+        &--mobile {
+            display: none;
+        }
+
+    
+        &--desktop {
+            display: inline-block;
+        }
+    }
+
+    .burger-menu {
+        display: none;
+    }
+
+    @media (max-width: 992px) {
+        .main-nav .nav-list {
+            gap: 16px;
+        }
+    }
+
+    @media (max-width: 930px) {
+
+
+        .header-btn--desktop {
+            display: none;
+        }
+
+        .main-nav {
+            display: none;
+            position: absolute;
+            top: 59px;
+            left: 0;
+            width: 100%;
+            background-color: $color-fullstie;
+            padding: 20px 0;
+            border-top: 1px solid $color-background-silver;
+            z-index: 99;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+
+            .nav-list {
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                gap: 24px;
+                height: auto;
+                padding: 0;
+                margin: 0;
+            }
+
+    
+            .header-btn--mobile {
+                display: inline-block;
+            }
+        }
+
+
+        .burger-checkbox:checked ~ .main-nav {
+            display: flex;
+        }
+
+        .burger-menu {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 30px;
+            height: 20px;
+            cursor: pointer;
+
+            span {
+                display: block;
+                width: 100%;
+                height: 3px;
+                background-color: $color-standart-lightGray;
+                border-radius: 2px;
+            }
+        }
+    }
+}
